@@ -1,1 +1,14 @@
 # Commands
+## Core
+* [help](temp)
+## Progression
+* [profile](temp)
+## Music
+* [play](temp)
+* [q](temp)
+* [pause](temp)
+* [resume](temp)
+* [skip](temp)
+* [stop](temp)
+## Fun
+* [copypasta](temp)
