@@ -1,4 +1,5 @@
 # Commands
+You can find below a list of commands sorted by category.
 ## Core
 * [help](https://github.com/AzzaDeveloper/cyfer-bot/wiki/help)
 ## Progression
